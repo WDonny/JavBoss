@@ -572,19 +572,21 @@ export default function DirectoryManager({
                             : zh('选择目录和子文件夹', 'Choose directory and subfolders')}
                         </button>
                       </div>
-                      <div className="flex flex-wrap items-center gap-2 text-xs text-blue-700">
+                      <div className="flex flex-wrap items-center gap-2 text-xs text-blue-700 dark:text-ui-primary-hover">
                         <span>{scanIncludeLabel(editScanInclude)}</span>
                         {editScanInclude.length > 0 && (
                           <button
                             type="button"
                             onClick={() => setEditScanInclude([])}
-                            className="text-blue-600 underline hover:text-blue-800"
+                            className="text-blue-600 dark:text-blue-400 underline hover:text-blue-800 dark:hover:text-blue-300"
                           >
                             {zh('改为扫描整个目录', 'Scan the whole directory')}
                           </button>
                         )}
                       </div>
-                      <div className="text-xs text-blue-700">{pathHelperText}</div>
+                      <div className="text-xs text-ui-primary-hover dark:text-blue-300">
+                        {pathHelperText}
+                      </div>
                     </form>
                   )}
                   <div className="flex flex-wrap items-center gap-2">
@@ -842,20 +844,20 @@ export default function DirectoryManager({
                 : zh('选择目录和子文件夹', 'Choose directory and subfolders')}
             </button>
           </div>
-          <div className="flex flex-wrap items-center gap-2 text-xs text-blue-700">
+          <div className="flex flex-wrap items-center gap-2 text-xs text-blue-700 dark:text-ui-primary-hover">
             <span>{scanIncludeLabel(scanInclude)}</span>
             {scanInclude.length > 0 && (
               <button
                 type="button"
                 onClick={() => setScanInclude([])}
-                className="text-blue-600 underline hover:text-blue-800"
+                className="text-blue-600 dark:text-blue-400 underline hover:text-blue-800 dark:hover:text-blue-300"
               >
                 {zh('改为扫描整个目录', 'Scan the whole directory')}
               </button>
             )}
           </div>
-          <div className="text-xs text-blue-700">{pathHelperText}</div>
-          {error && <div className="text-sm text-red-600">{error}</div>}
+          <div className="text-xs text-ui-primary-hover dark:text-blue-300">{pathHelperText}</div>
+          {error && <div className="text-sm text-red-600 dark:text-red-300">{error}</div>}
           <div className="flex justify-end gap-2">
             <button
               type="button"
